@@ -1,0 +1,68 @@
+.mobile-menu {
+  position: fixed;
+  inset: 0;
+  background: rgba(0, 0, 0, 0.6);
+  z-index: 25;
+}
+
+.mobile-menu__panel {
+  background: #1a1b22;
+  color: #fff;
+  border-radius: 0 0 16px 16px;
+}
+
+.mobile-menu_theme_light .mobile-menu__panel {
+  background: #fff;
+  color: #1a1b22;
+}
+
+.mobile-menu__header {
+  height: 64px;
+  border-bottom: 1px solid rgba(255, 255, 255, 0.2);
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 0 16px;
+}
+
+.mobile-menu_theme_light .mobile-menu__header {
+  border-bottom-color: rgba(26, 27, 34, 0.2);
+}
+
+.mobile-menu__brand {
+  font-family: 'Roboto Slab', Georgia, serif;
+  font-size: 24px;
+}
+
+.mobile-menu__close {
+  border: 0;
+  background: transparent;
+  color: inherit;
+  font-size: 34px;
+}
+
+.mobile-menu__content {
+  padding: 16px;
+  display: flex;
+  flex-direction: column;
+  gap: 28px;
+}
+
+.mobile-menu__link {
+  font-size: 24px;
+}
+
+.mobile-menu__button {
+  height: 56px;
+  border-radius: 100px;
+  border: 1px solid currentColor;
+  font-size: 24px;
+  background: transparent;
+  color: inherit;
+}
+
+@media (min-width: 701px) {
+  .mobile-menu {
+    display: none;
+  }
+}

@@ -1,0 +1,32 @@
+.footer {
+  max-width: 1232px;
+  margin: 0 auto;
+  padding: 30px 16px;
+  display: flex;
+  justify-content: space-between;
+  gap: 16px;
+  color: #b6bcbf;
+  font-size: 22px;
+}
+
+.footer__links {
+  display: flex;
+  align-items: center;
+  gap: 30px;
+  color: #1a1b22;
+}
+
+.footer__icon {
+  font-size: 28px;
+}
+
+@media (max-width: 700px) {
+  .footer {
+    flex-direction: column-reverse;
+    font-size: 30px;
+  }
+
+  .footer__links {
+    justify-content: space-between;
+  }
+}

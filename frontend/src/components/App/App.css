@@ -1,0 +1,46 @@
+.app {
+  min-height: 100vh;
+}
+
+.popup-success {
+  position: fixed;
+  inset: 0;
+  background: rgba(0, 0, 0, 0.55);
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  z-index: 30;
+}
+
+.popup-success__card {
+  width: min(430px, calc(100% - 32px));
+  background: #fff;
+  border-radius: 16px;
+  padding: 42px 36px;
+  position: relative;
+}
+
+.popup-success__title {
+  font-size: 38px;
+  margin: 0 0 14px;
+}
+
+.popup-success__link {
+  border: 0;
+  background: transparent;
+  color: var(--accent);
+  font-size: 32px;
+  padding: 0;
+}
+
+.popup-success__close {
+  position: absolute;
+  right: -42px;
+  top: -42px;
+  width: 40px;
+  height: 40px;
+  border: 0;
+  background: transparent;
+  color: #fff;
+  font-size: 40px;
+}

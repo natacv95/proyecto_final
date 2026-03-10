@@ -1,0 +1,53 @@
+@font-face {
+  font-family: 'Roboto';
+  src: local('Roboto');
+  font-weight: 400;
+}
+
+@font-face {
+  font-family: 'Roboto Slab';
+  src: local('Roboto Slab');
+  font-weight: 700;
+}
+
+:root {
+  --bg-light: #f5f6f7;
+  --text-main: #1a1b22;
+  --text-muted: #b6bcbf;
+  --text-soft: #ffffff;
+  --accent: #2f71e5;
+  --accent-hover: #347eff;
+  --border-light: rgba(255, 255, 255, 0.2);
+  --card-bg: #ffffff;
+  --danger: #ff4d4f;
+}
+
+body {
+  margin: 0;
+  font-family: 'Roboto', Arial, sans-serif;
+  color: var(--text-main);
+  background: #fff;
+}
+
+h1,
+h2,
+h3,
+h4,
+h5,
+h6 {
+  font-family: 'Roboto Slab', Georgia, serif;
+  margin: 0;
+}
+
+a {
+  color: inherit;
+  text-decoration: none;
+}
+
+button {
+  cursor: pointer;
+}
+
+.page {
+  min-height: 100vh;
+}

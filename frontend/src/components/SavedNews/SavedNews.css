@@ -1,0 +1,8 @@
+.saved-news {
+  background: #fff;
+}
+
+.saved-news__list-wrap {
+  background: var(--bg-light);
+  padding: 44px 0 60px;
+}

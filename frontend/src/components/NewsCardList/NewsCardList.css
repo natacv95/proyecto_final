@@ -1,0 +1,8 @@
+.news-card-list {
+  max-width: 1232px;
+  margin: 0 auto;
+  padding: 0 16px;
+  display: grid;
+  gap: 16px;
+  grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+}

@@ -1,0 +1,12 @@
+{
+  "users": [
+    {
+      "_id": "08bc876c-7afa-46c2-9717-d8f11dc3b497",
+      "email": "test@test.com",
+      "name": "test",
+      "passwordHash": "$2a$10$sy96mOy22h5o/KFmklvwjuj9LZXdzmwKckcZw6BtdUzFqKGGOwtTa",
+      "createdAt": "2026-03-10T04:08:44.093Z"
+    }
+  ],
+  "articles": []
+}
